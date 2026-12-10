@@ -1,0 +1,62 @@
+{
+  "scenario": "all_healthy",
+  "generated_at": "2026-12-10T03:31:12+00:00",
+  "environment": "production",
+  "services": [
+    {
+      "service_name": "shop-catalog-service",
+      "status": "GREEN",
+      "tier": "tier-1",
+      "host_group": "prod-us-east-web",
+      "availability_pct": 99.98,
+      "error_rate_pct": 0.18,
+      "p95_latency_ms": 142,
+      "throughput_rpm": 4300,
+      "status_reason": "All SLIs within target thresholds."
+    },
+    {
+      "service_name": "configurator-engine",
+      "status": "GREEN",
+      "tier": "tier-2",
+      "host_group": "prod-us-east-app",
+      "availability_pct": 99.95,
+      "error_rate_pct": 0.32,
+      "p95_latency_ms": 215,
+      "throughput_rpm": 2180,
+      "status_reason": "Operating normally."
+    },
+    {
+      "service_name": "checkout-api",
+      "status": "GREEN",
+      "tier": "tier-1",
+      "host_group": "prod-us-east-core",
+      "availability_pct": 99.97,
+      "error_rate_pct": 0.25,
+      "p95_latency_ms": 188,
+      "throughput_rpm": 1920,
+      "status_reason": "Healthy response times and low error rate."
+    },
+    {
+      "service_name": "payment-gateway-service",
+      "status": "GREEN",
+      "tier": "tier-1",
+      "host_group": "prod-us-east-payments",
+      "availability_pct": 99.99,
+      "error_rate_pct": 0.12,
+      "p95_latency_ms": 240,
+      "throughput_rpm": 1650,
+      "status_reason": "Upstream processor latency nominal."
+    },
+    {
+      "service_name": "order-fulfillment-worker",
+      "status": "GREEN",
+      "tier": "tier-2",
+      "host_group": "prod-us-east-workers",
+      "availability_pct": 99.96,
+      "error_rate_pct": 0.2,
+      "p95_latency_ms": 310,
+      "throughput_rpm": 1120,
+      "status_reason": "Queue consumer lag within SLA."
+    }
+  ]
+}

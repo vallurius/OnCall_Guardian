@@ -1,0 +1,56 @@
+{
+  "scenario": "all_healthy",
+  "generated_at": "2026-12-10T03:31:12+00:00",
+  "queues": [
+    {
+      "queue_name": "checkout-orders-dlq",
+      "is_dlq": true,
+      "source_queue": "checkout-orders-queue",
+      "region": "us-east-1",
+      "criticality": "critical",
+      "messages_available": 0,
+      "messages_in_flight": 0,
+      "oldest_message_age_seconds": 0
+    },
+    {
+      "queue_name": "payment-retry-dlq",
+      "is_dlq": true,
+      "source_queue": "payment-processing-queue",
+      "region": "us-east-1",
+      "criticality": "high",
+      "messages_available": 0,
+      "messages_in_flight": 0,
+      "oldest_message_age_seconds": 0
+    },
+    {
+      "queue_name": "inventory-sync-dlq",
+      "is_dlq": true,
+      "source_queue": "inventory-updates-queue",
+      "region": "us-east-1",
+      "criticality": "standard",
+      "messages_available": 0,
+      "messages_in_flight": 0,
+      "oldest_message_age_seconds": 0
+    },
+    {
+      "queue_name": "checkout-orders-queue",
+      "is_dlq": false,
+      "source_queue": null,
+      "region": "us-east-1",
+      "criticality": "critical",
+      "messages_available": 14,
+      "messages_in_flight": 6,
+      "oldest_message_age_seconds": 12
+    },
+    {
+      "queue_name": "inventory-updates-queue",
+      "is_dlq": false,
+      "source_queue": null,
+      "region": "us-east-1",
+      "criticality": "standard",
+      "messages_available": 9,
+      "messages_in_flight": 3,
+      "oldest_message_age_seconds": 8
+    }
+  ]
+}

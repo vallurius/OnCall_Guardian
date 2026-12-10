@@ -1,0 +1,105 @@
+{
+  "scenario": "all_healthy",
+  "generated_at": "2026-12-10T03:31:12+00:00",
+  "window_minutes": 15,
+  "pages": [
+    {
+      "page_name": "Shop",
+      "current_error_count": 22,
+      "baseline_error_count": 25,
+      "requests_per_min": 4200,
+      "top_error_code": "HTTP_404_ITEM_NOT_FOUND",
+      "sample_error_message": "Routine catalog lookup misses within expected range."
+    },
+    {
+      "page_name": "Configure",
+      "current_error_count": 15,
+      "baseline_error_count": 18,
+      "requests_per_min": 2150,
+      "top_error_code": "HTTP_400_INVALID_OPTION",
+      "sample_error_message": "Minor client validation errors within normal baseline."
+    },
+    {
+      "page_name": "Checkout",
+      "current_error_count": 10,
+      "baseline_error_count": 12,
+      "requests_per_min": 1840,
+      "top_error_code": "HTTP_422_CARD_DECLINED",
+      "sample_error_message": "Normal payment validation responses."
+    }
+  ],
+  "historical_trends": [
+    {
+      "timestamp": "09:00",
+      "Shop": 21,
+      "Configure": 15,
+      "Checkout": 9
+    },
+    {
+      "timestamp": "09:15",
+      "Shop": 23,
+      "Configure": 16,
+      "Checkout": 10
+    },
+    {
+      "timestamp": "09:30",
+      "Shop": 22,
+      "Configure": 17,
+      "Checkout": 11
+    },
+    {
+      "timestamp": "09:45",
+      "Shop": 24,
+      "Configure": 15,
+      "Checkout": 10
+    },
+    {
+      "timestamp": "10:00",
+      "Shop": 25,
+      "Configure": 16,
+      "Checkout": 12
+    },
+    {
+      "timestamp": "10:15",
+      "Shop": 23,
+      "Configure": 18,
+      "Checkout": 11
+    },
+    {
+      "timestamp": "10:30",
+      "Shop": 22,
+      "Configure": 16,
+      "Checkout": 10
+    },
+    {
+      "timestamp": "10:45",
+      "Shop": 24,
+      "Configure": 15,
+      "Checkout": 9
+    },
+    {
+      "timestamp": "11:00",
+      "Shop": 23,
+      "Configure": 17,
+      "Checkout": 11
+    },
+    {
+      "timestamp": "11:15",
+      "Shop": 22,
+      "Configure": 16,
+      "Checkout": 10
+    },
+    {
+      "timestamp": "11:30",
+      "Shop": 21,
+      "Configure": 15,
+      "Checkout": 11
+    },
+    {
+      "timestamp": "11:45",
+      "Shop": 22,
+      "Configure": 15,
+      "Checkout": 10
+    }
+  ]
+}
